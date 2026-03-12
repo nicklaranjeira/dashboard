@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduStock - Dashboard de Inventário</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="layout-app">
+        <!-- ===== SIDEBAR ===== -->
+        <aside class="barra-lateral">
+            <!-- Logo -->
+            <div class="barra-lateral-logo">
+                <div class="barra-lateral-logo-icon">
+                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-617_32ae8411.svg" alt="EduStock logo">
+                </div>
+                <span class="barra-lateral-logo-text">EduStock</span>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="barra-lateral-nav">
+                <button class="link-navegacao ativo">
+                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-623_deb3dde1.svg" alt="">
+                    Painel
+                </button>
+                <button class="link-navegacao">
+                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-627_ca782205.svg" alt="" style="width: 19px; height: 20px;">
+                    Inventário
+                </button>
+                <button class="link-navegacao">
+                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-631_59fa6452.svg" alt="" style="width: 16px; height: 16px;">
+                    Relatórios
+                </button>
+                <button class="link-navegacao">
+                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-635_e2020b75.svg" alt="" style="width: 20px; height: 20px;">
+                    Configurações
+                </button>
+            </nav>
+
+            <!-- Support -->
+            <div class="barra-lateral-support">
+                <div class="barra-lateral-support-inner">
+                    <span class="rotulo-suporte">Suporte</span>
+                    <div class="link-suporte">
+                        <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-643_7b262485.svg" alt="">
+                        <span class="link-suporte-text">Central de Ajuda</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- ===== MAIN CONTENT ===== -->
+        <div class="conteudo-principal">
+            <!-- Header -->
+            <header class="cabecalho">
+                <div class="cabecalho-search">
+                    <div class="envoltorio-busca">
+                        <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-653_db3fa522.svg" alt="" class="icone-busca">
+                        <input type="text" class="entrada-busca" placeholder="Pesquisar inventário...">
+                    </div>
+                </div>
+
+                <div class="cabecalho-right">
+                    <button class="cabecalho-bell-btn" aria-label="Notificações">
+                        <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-657_8b013dce.svg" alt="">
+                    </button>
+                    <div class="cabecalho-divider"></div>
+                    <div class="cabecalho-user">
+                        <div class="cabecalho-user-info">
+                            <span class="cabecalho-user-name">Administrador</span>
+                            <span class="cabecalho-user-org">Academia Santa Maria</span>
+                        </div>
+                        <div class="cabecalho-avatar">
+                            <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-667_98cb9f8a.webp" alt="Foto do usuário">
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Page Content -->
+            <div class="conteudo-pagina">
+                <!-- Hero Stats Section -->
+                <section class="secao-heroi-stats">
+                    <div class="hero-cabecalho">
+                        <div class="bloco-titulo-heroi">
+                            <h1 class="titulo-heroi">Visão Geral do Inventário</h1>
+                            <p class="subtitulo-heroi">Acompanhe e gerencie os ativos físicos do campus em todos os departamentos.</p>
+                        </div>
+                        <button class="botao-adicionar">
+                            <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-679_699e630c.svg" alt="">
+                            + Adicionar Novo Item
+                        </button>
+                    </div>
+
+                    <!-- Stat Cards -->
+                    <div class="grade-stats">
+                        <!-- Card 1: Total de Ativos -->
+                        <div class="cartao-stat">
+                            <div class="cartao-stat-top">
+                                <div class="fundo-icone-stat cinza">
+                                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-686_bbaec8d5.svg" alt="">
+                                </div>
+                                <div class="distintivo-stat verde">
+                                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-689_42f5bbd7.svg" alt="">
+                                    +12%
+                                </div>
+                            </div>
+                            <div>
+                                <p class="rotulo-stat">Total de Ativos</p>
+                                <p class="valor-stat">2,840</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Itens em Uso -->
+                        <div class="cartao-stat">
+                            <div class="cartao-stat-top">
+                                <div class="fundo-icone-stat azul">
+                                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-699_87362ba7.svg" alt="">
+                                </div>
+                                <div class="distintivo-stat cinza">
+                                    Semestre Atual
+                                </div>
+                            </div>
+                            <div>
+                                <p class="rotulo-stat">Itens em Uso</p>
+                                <p class="valor-stat">2,156</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: Necessita Reparo -->
+                        <div class="cartao-stat borda-alerta">
+                            <div class="cartao-stat-top">
+                                <div class="fundo-icone-stat vermelho">
+                                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-710_c6c10b2c.svg" alt="">
+                                </div>
+                                <div class="distintivo-stat vermelho">
+                                    <span style="font-size: 10px;">⚠</span>
+                                    Alta Prioridade
+                                </div>
+                            </div>
+                            <div>
+                                <p class="rotulo-stat">Necessita Reparo</p>
+                                <p class="valor-stat">42</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Table Section -->
+                <section class="secao-tabela">
+                    <!-- Table Header -->
+                    <div class="table-cabecalho">
+                        <div class="table-cabecalho-left">
+                            <span class="titulo-tabela">Lista de Ativos</span>
+                            <div class="abas-tabela">
+                                <button class="botao-aba ativo">Todos</button>
+                                <button class="botao-aba">Mobiliário</button>
+                                <button class="botao-aba">Tecnologia</button>
+                            </div>
+                        </div>
+                        <div class="table-cabecalho-right">
+                            <button class="botao-contorno">
+                                <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-734_89915b11.svg" alt="">
+                                Filtrar
+                            </button>
+                            <button class="botao-contorno">
+                                <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-738_dc511944.svg" alt="">
+                                Exportar
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Table -->
+                    <table class="tabela-dados">
+                        <thead>
+                            <tr>
+                                <th>Nome do Item</th>
+                                <th>Categoria</th>
+                                <th>Quantidade</th>
+                                <th>Status</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="celula-item">
+                                        <div class="fundo-icone-item">
+                                            <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-756_ee4bd075.svg" alt="">
+                                        </div>
+                                        <div>
+                                            <div class="nome-item">Ergonomic Chair</div>
+                                            <div class="id-item">ID: FUR-001-2024</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Mobiliário</td>
+                                <td>124</td>
+                                <td>
+                                    <span class="distintivo-status disponivel">Disponível</span>
+                                </td>
+                                <td class="celula-acoes">
+                                    <button class="botao-pontos" aria-label="Ações">
+                                        <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663430490499/StTNho6sNXFVs4Ai2F6m24/1-772_788fd1ac.svg" alt="">
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <!-- Table Footer -->
+                    <div class="rodape-tabela">
+                        <span class="info-tabela">Mostrando 1 a 4 de 2.840 resultados</span>
+                        <div class="paginacao">
+                            <button class="botao-pagina" disabled>Anterior</button>
+                            <button class="botao-pagina">Próximo</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
